@@ -6,7 +6,7 @@
 
 ### Custom Rocketact Plugin
 
-新建自定义 `Rocketact` 插件，放在项目指定目录下，例如 `scripts`，新建文件 `custom-rocketplugins.js`，内容如下：
+新建自定义 `Rocketact` 插件，放在项目指定目录下，例如 `scripts`，新建文件 `custom-rocketplugin.js`，内容如下：
 
 ```javascript
 const path = require("path");
